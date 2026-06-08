@@ -71,14 +71,38 @@ if (burger && mobileNav) {
   burger.addEventListener('click', () => {
     const isOpen = burger.getAttribute('aria-expanded') === 'true';
     burger.setAttribute('aria-expanded', String(!isOpen));
-    mobileNav.hidden = isOpen;
+    if (isOpen) {
+      mobileNav.style.maxHeight = '0';
+      mobileNav.style.opacity = '0';
+      setTimeout(() => { mobileNav.hidden = true; }, 280);
+    } else {
+      mobileNav.hidden = false;
+      requestAnimationFrame(() => {
+        mobileNav.style.maxHeight = mobileNav.scrollHeight + 'px';
+        mobileNav.style.opacity = '1';
+      });
+    }
   });
 
   mobileNav.querySelectorAll('a').forEach(link => {
     link.addEventListener('click', () => {
       burger.setAttribute('aria-expanded', 'false');
-      mobileNav.hidden = true;
+      mobileNav.style.maxHeight = '0';
+      mobileNav.style.opacity = '0';
+      setTimeout(() => { mobileNav.hidden = true; }, 280);
     });
+  });
+
+  // Close menu when clicking outside
+  document.addEventListener('click', e => {
+    if (!burger.contains(e.target) && !mobileNav.contains(e.target)) {
+      if (burger.getAttribute('aria-expanded') === 'true') {
+        burger.setAttribute('aria-expanded', 'false');
+        mobileNav.style.maxHeight = '0';
+        mobileNav.style.opacity = '0';
+        setTimeout(() => { mobileNav.hidden = true; }, 280);
+      }
+    }
   });
 }
 
