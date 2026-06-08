@@ -255,12 +255,42 @@ document.getElementById('copyResultBtn').addEventListener('click', () => {
   copyToClipboard(text);
 });
 
-// --- Citation copy buttons ---
+// --- Copy buttons ---
 document.querySelectorAll('.copy-btn').forEach(btn => {
   btn.addEventListener('click', () => {
     const type = btn.dataset.copy;
-    const textEl = document.getElementById(`${type}-text`);
-    copyToClipboard(textEl.textContent.trim());
+    let textEl;
+    // Map copy targets to their container elements
+    const targets = {
+      apa:      'apa-text',
+      journal:  'journal-text',
+      formalES: 'formalESText',
+      formalEN: 'formalENText',
+      emailES:  'emailESText',
+      emailEN:  'emailENText',
+    };
+    const id = targets[type];
+    if (id) {
+      textEl = document.getElementById(id);
+      copyToClipboard(textEl ? textEl.innerText.trim() : '');
+    }
+  });
+});
+
+// --- Email tabs ---
+const emailTabs = document.querySelectorAll('.etab');
+emailTabs.forEach(tab => {
+  tab.addEventListener('click', () => {
+    const target = tab.getAttribute('aria-controls');
+    emailTabs.forEach(t => {
+      t.classList.remove('etab--active');
+      t.setAttribute('aria-selected', 'false');
+    });
+    tab.classList.add('etab--active');
+    tab.setAttribute('aria-selected', 'true');
+    document.querySelectorAll('.email-panel').forEach(panel => {
+      panel.hidden = panel.id !== target;
+    });
   });
 });
 
@@ -296,7 +326,7 @@ function showToast() {
 }
 
 // --- Scroll reveal ---
-const revealEls = document.querySelectorAll('.section-header, .item-card, .psycho-card, .about-grid, .citation-card, .contact-card, .structure-note, .permission-grid');
+const revealEls = document.querySelectorAll('.section-header, .item-card, .psycho-card, .about-grid, .citation-card, .contact-card, .structure-note, .instr-card, .tip-card, .ll-item, .scoring-box, .perm-notice-big, .formal-doc, .use-item, .email-response-section');
 
 revealEls.forEach(el => el.classList.add('reveal'));
 
