@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Escala de Dependencia hacia la Inteligencia Artificial (DIA) — Instrumento psicométrico validado para evaluar la dependencia a la IA en universitarios." />
+  <meta name="author" content="Dr. Wilter C. Morales-García" />
+  <meta property="og:title" content="Escala DIA — Dependencia hacia la Inteligencia Artificial" />
+  <meta property="og:description" content="Instrumento psicométrico de 5 ítems. Úsalo libremente con cita al artículo original." />
+  <meta property="og:type" content="website" />
+  <title>Escala DIA / DAI Scale — Dr. Wilter C. Morales-García</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Jost:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- NAVIGATION -->
+  <header class="site-header" role="banner">
+    <nav class="nav-container" aria-label="Navegación principal">
+      <a href="#hero" class="nav-brand" aria-label="Inicio — Escala DIA/DAI">
+        <span class="brand-abbr">DIA</span>
+        <span class="brand-sep" aria-hidden="true">/</span>
+        <span class="brand-abbr">DAI</span>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="#about" data-es="Sobre la Escala" data-en="About">Sobre la Escala</a></li>
+        <li><a href="#test" data-es="Aplicar Escala" data-en="Take the Scale">Aplicar Escala</a></li>
+        <li><a href="#psychometrics" data-es="Psicometría" data-en="Psychometrics">Psicometría</a></li>
+        <li><a href="#citation" data-es="Cita" data-en="Citation">Cita</a></li>
+        <li><a href="#contact" data-es="Contacto" data-en="Contact">Contacto</a></li>
+      </ul>
+      <div class="nav-controls">
+        <button class="lang-toggle" id="langToggle" aria-pressed="false" aria-label="Cambiar idioma a inglés">
+          <span class="lang-label" aria-hidden="true">ES</span>
+          <span class="lang-track" aria-hidden="true"></span>
+          <span class="lang-label" aria-hidden="true">EN</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Abrir menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+    <nav id="mobileMenu" class="mobile-menu" aria-label="Menú móvil" hidden>
+      <ul role="list">
+        <li><a href="#about" data-es="Sobre la Escala" data-en="About">Sobre la Escala</a></li>
+        <li><a href="#test" data-es="Aplicar Escala" data-en="Take the Scale">Aplicar Escala</a></li>
+        <li><a href="#psychometrics" data-es="Psicometría" data-en="Psychometrics">Psicometría</a></li>
+        <li><a href="#citation" data-es="Cita" data-en="Citation">Cita</a></li>
+        <li><a href="#contact" data-es="Contacto" data-en="Contact">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+
+    <!-- HERO -->
+    <section id="hero" class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-orb hero-orb--1"></div>
+        <div class="hero-orb hero-orb--2"></div>
+        <div class="hero-grid"></div>
+      </div>
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot" aria-hidden="true"></span>
+          <span data-es="Instrumento Psicométrico Validado" data-en="Validated Psychometric Instrument">Instrumento Psicométrico Validado</span>
+        </div>
+        <h1 id="hero-title" class="hero-title">
+          <span class="title-line title-es" lang="es">Escala de Dependencia</span>
+          <span class="title-line title-accent" aria-hidden="true">↗</span>
+          <span class="title-line title-sub" lang="es">hacia la Inteligencia Artificial</span>
+          <span class="title-abbr" aria-label="DIA / DAI">DIA <em>/</em> DAI</span>
+        </h1>
+        <p class="hero-sub" lang="en" data-es="Evalúa el nivel de dependencia hacia la IA en 5 ítems — libre para investigación académica y científica." data-en="Measures AI dependence in 5 items — free for academic and scientific research.">
+          Evalúa el nivel de dependencia hacia la IA en 5 ítems — libre para investigación académica y científica.
+        </p>
+        <div class="hero-cta">
+          <a href="#test" class="btn btn--primary" data-es="Aplicar la Escala" data-en="Take the Scale">Aplicar la Escala</a>
+          <a href="#about" class="btn btn--ghost" data-es="Conocer más" data-en="Learn more">Conocer más</a>
+        </div>
+        <div class="hero-stats" aria-label="Estadísticas del instrumento">
+          <div class="stat-item">
+            <span class="stat-num">5</span>
+            <span class="stat-label" data-es="Ítems" data-en="Items">Ítems</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item">
+            <span class="stat-num">528</span>
+            <span class="stat-label" data-es="Muestra" data-en="Sample">Muestra</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item">
+            <span class="stat-num">α .87</span>
+            <span class="stat-label" data-es="Confiabilidad" data-en="Reliability">Confiabilidad</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item">
+            <span class="stat-num">2024</span>
+            <span class="stat-label" data-es="Publicación" data-en="Published">Publicación</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll" aria-hidden="true">
+        <span class="scroll-text" data-es="desplazar" data-en="scroll">desplazar</span>
+        <span class="scroll-line"></span>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-es="Descripción" data-en="Description">Descripción</span>
+          <h2 id="about-title" class="section-title" data-es="Sobre la Escala DIA/DAI" data-en="About the DIA/DAI Scale">Sobre la Escala DIA/DAI</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text">
+            <p class="lead" lang="es" data-es="La Escala de Dependencia hacia la Inteligencia Artificial (DIA) evalúa el nivel de dependencia que presentan los estudiantes universitarios hacia la inteligencia artificial." data-en="The Dependence on Artificial Intelligence Scale (DAI) measures the level of dependence that university students have on artificial intelligence.">
+              La Escala de Dependencia hacia la Inteligencia Artificial (DIA) evalúa el nivel de dependencia que presentan los estudiantes universitarios hacia la inteligencia artificial.
+            </p>
+            <p lang="es" data-es="Consta de 5 ítems en formato tipo Likert de cinco opciones, desde «Completamente falso para mí» hasta «Me describe perfectamente». Fue validada en una muestra de 528 estudiantes universitarios peruanos de entre 18 y 37 años." data-en="It consists of 5 items on a five-point Likert scale, ranging from «Completely untrue for me» to «Describes me perfectly». It was validated with a sample of 528 Peruvian university students aged 18 to 37.">
+              Consta de 5 ítems en formato tipo Likert de cinco opciones, desde «Completamente falso para mí» hasta «Me describe perfectamente». Fue validada en una muestra de 528 estudiantes universitarios peruanos de entre 18 y 37 años.
+            </p>
+            <p lang="es" data-es="La escala opera como medida continua: puntuaciones más altas indican mayor dependencia hacia la IA, y puntuaciones más bajas reflejan menor dependencia. No se recomienda el uso de puntos de corte arbitrarios." data-en="The scale operates as a continuous measure: higher scores indicate greater AI dependence, and lower scores reflect lower AI dependence. Arbitrary cut-off points are not recommended.">
+              La escala opera como medida continua: puntuaciones más altas indican mayor dependencia hacia la IA, y puntuaciones más bajas reflejan menor dependencia. No se recomienda el uso de puntos de corte arbitrarios.
+            </p>
+            <div class="permission-banner">
+              <div class="permission-icon" aria-hidden="true">◎</div>
+              <p data-es="Uso libre para investigación, docencia y práctica clínica. Solo se requiere citar el artículo original." data-en="Free for research, teaching, and clinical practice. Only a citation of the original article is required.">
+                Uso libre para investigación, docencia y práctica clínica. Solo se requiere citar el artículo original.
+              </p>
+            </div>
+          </div>
+          <aside class="about-aside" aria-labelledby="author-heading">
+            <h3 id="author-heading" class="aside-title" data-es="Autor" data-en="Author">Autor</h3>
+            <div class="author-card">
+              <div class="author-avatar" aria-hidden="true">WM</div>
+              <div class="author-info">
+                <strong>Dr. Wilter C. Morales-García</strong>
+                <span>Universidad Peruana Unión</span>
+                <a href="mailto:wiltermorales@upeu.edu.pe" class="author-email">wiltermorales@upeu.edu.pe</a>
+              </div>
+            </div>
+            <h3 class="aside-title" data-es="Publicación" data-en="Publication">Publicación</h3>
+            <div class="journal-card">
+              <div class="journal-icon" aria-hidden="true">◈</div>
+              <div>
+                <strong>Frontiers in Education</strong>
+                <span>Vol. 9, 2024</span>
+                <a href="https://doi.org/10.3389/feduc.2024.1323898" target="_blank" rel="noopener noreferrer" class="doi-link">DOI: 10.3389/feduc.2024.1323898</a>
+              </div>
+            </div>
+            <h3 class="aside-title" data-es="Rango de puntuación" data-en="Score range">Rango de puntuación</h3>
+            <div class="score-range">
+              <div class="range-track" aria-hidden="true">
+                <span class="range-min">5</span>
+                <div class="range-bar">
+                  <div class="range-fill"></div>
+                </div>
+                <span class="range-max">25</span>
+              </div>
+              <div class="range-labels">
+                <span data-es="Baja dependencia" data-en="Low dependence">Baja dependencia</span>
+                <span data-es="Alta dependencia" data-en="High dependence">Alta dependencia</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE TEST -->
+    <section id="test" class="section test" aria-labelledby="test-title">
+      <div class="test-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-es="Instrumento" data-en="Instrument">Instrumento</span>
+          <h2 id="test-title" class="section-title" data-es="Aplicar la Escala" data-en="Take the Scale">Aplicar la Escala</h2>
+          <p class="section-desc" data-es="Lee cada afirmación y selecciona la opción que mejor describa cómo te sientes frente al uso de la inteligencia artificial." data-en="Read each statement and select the option that best describes how you generally feel regarding the use of artificial intelligence.">
+            Lee cada afirmación y selecciona la opción que mejor describa cómo te sientes frente al uso de la inteligencia artificial.
+          </p>
+        </div>
+
+        <form id="scaleForm" class="scale-form" novalidate aria-live="polite">
+          <fieldset class="response-legend-set">
+            <legend class="sr-only" data-es="Opciones de respuesta" data-en="Response options">Opciones de respuesta</legend>
+            <div class="response-scale-header" aria-hidden="true">
+              <span class="rs-label rs-label--low" data-es="Completamente falso" data-en="Completely untrue">Completamente falso</span>
+              <div class="rs-points">
+                <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span>
+              </div>
+              <span class="rs-label rs-label--high" data-es="Me describe perfectamente" data-en="Describes me perfectly">Me describe perfectamente</span>
+            </div>
+          </fieldset>
+
+          <ol class="items-list" role="list">
+            <li class="item-card" data-item="1">
+              <div class="item-number" aria-hidden="true">01</div>
+              <fieldset>
+                <legend class="item-text">
+                  <span lang="es" data-es="Me siento desprotegido/a cuando no tengo acceso a la IA." data-en="I feel unprotected when I do not have access to AI.">Me siento desprotegido/a cuando no tengo acceso a la IA.</span>
+                </legend>
+                <div class="likert-options" role="radiogroup" aria-label="Ítem 1">
+                  <label class="likert-option" data-value="1">
+                    <input type="radio" name="item1" value="1" required aria-label="Completamente falso para mí" />
+                    <span class="option-dot" aria-hidden="true"><span class="dot-inner"></span></span>
+                    <span class="option-val" aria-hidden="true">1</span>
+                  </label>
+                  <label class="likert-option" data-value="2">
+                    <input type="radio" name="item1" value="2" aria-label="Mayormente falso para mí" />
+                    <span class="option-dot" aria-hidden="true"><span class="dot-inner"></span></span>
+                    <span class="option-val" aria-hidden="true">2</span>
+                  </label>
+                  <label class="likert-option" data-value="3">
+                    <input type="radio" name="item1" value="3" aria-label="Ni verdadero ni falso para mí" />
+                    <span class="option-dot" aria-hidden="true"><span class="dot-inner"></span></span>
+                    <span class="option-val" aria-hidden="true">3</span>
+                  </label>
+                  <label class="likert-option" data-value="4">
+                    <input type="radio" name="item1" value="4" aria-label="Mayormente verdadero para mí" />
+                    <span class="option-dot" aria-hidden="true"><span class="dot-inner"></span></span>
+                    <span class="option-val" aria-hidden="true">4</span>
+                  </label>
+                  <label class="likert-option" data-value="5">
+                    <input type="radio" name="item1" value="5" aria-label="Me describe perfectamente" />
+                    <span class="option-dot" aria-hidden="true"><span class="dot-inner"></span></span>
+                    <span class="option-val" aria-hidden="true">5</span>
+                  </label>
+                </div>
+              </fieldset>
+            </li>
+
+            <li class="item-card" data-item="2">
+              <div class="item-number" aria-hidden="true">02</div>
+              <fieldset>
+                <legend class="item-text">
+                  <span lang="es" data-es="Me preocupa la idea de ser dejado/a atrás en mis tareas o proyectos si no uso la IA." data-en="I am concerned about the idea of being left behind in my tasks or projects if I do not use AI.">Me preocupa la idea de ser dejado/a atrás en mis tareas o proyectos si no uso la IA.</span>
+                </legend>
+                <div class="likert-options" role="radiogroup" aria-label="Ítem 2">
+                  <label class="likert-option" data-value="1"><input type="radio" name="item2" value="1" required aria-label="Completamente falso para mí" /><span class="option-dot" aria-hidden="true"><span class="dot-inner"></span></span><span class="option-val" aria-hidden="true">1</span></label>
+                  <label class="likert-option" data-value="2"><input type="radio" name="item2" value="2" aria-label="Mayormente falso para mí" /><span class="option-dot" aria-hidden="true"><span class="dot-inner"></span></span><span class="option-val" aria-hidden="true">2</span></label>
+                  <label class="likert-option" data-value="3"><input type="radio" name="item2" value="3" aria-label="Ni verdadero ni falso para mí" /><span class="option-dot" aria-hidden="true"><span class="dot-inner"></span></span><span class="option-val" aria-hidden="true">3</span></label>
+                  <label class="likert-option" data-value="4"><input type="radio" name="item2" value="4" aria-label="Mayormente verdadero para mí" /><span class="option-dot" aria-hidden="true"><span class="dot-inner"></span></span><span class="option-val" aria-hidden="true">4</span></label>
+                  <label class="likert-option" data-value="5"><input type="radio" name="item2" value="5" aria-label="Me describe perfectamente" /><span class="option-dot" aria-hidden="true"><span class="dot-inner"></span></span><span class="option-val" aria-hidden="true">5</span></label>
+                </div>
+              </fieldset>
+            </li>
+
+            <li class="item-card" data-item="3">
+              <div class="item-number" aria-hidden="true">03</div>
+              <fieldset>
+                <legend class="item-text">
+                  <span lang="es" data-es="Hago todo lo posible por estar al día con la IA para impresionar o mantenerme relevante en mi ámbito." data-en="I do everything possible to stay updated with AI to impress or remain relevant in my field.">Hago todo lo posible por estar al día con la IA para impresionar o mantenerme relevante en mi ámbito.</span>
+                </legend>
+                <div class="likert-options" role="radiogroup" aria-label="Ítem 3">
+                  <label class="likert-option" data-value="1"><input type="radio" name="item3" value="1" required aria-label="Completamente falso para mí" /><span class="option-dot" aria-hidden="true"><span class="dot-inner"></span></span><span class="option-val" aria-hidden="true">1</span></label>
+                  <label class="likert-option" data-value="2"><input type="radio" name="item3" value="2" aria-label="Mayormente falso para mí" /><span class="option-dot" aria-hidden="true"><span class="dot-inner"></span></span><span class="option-val" aria-hidden="true">2</span></label>
+                  <label class="likert-option" data-value="3"><input type="radio" name="item3" value="3" aria-label="Ni verdadero ni falso para mí" /><span class="option-dot" aria-hidden="true"><span class="dot-inner"></span></span><span class="option-val" aria-hidden="true">3</span></label>
+                  <label class="likert-option" data-value="4"><input type="radio" name="item3" value="4" aria-label="Mayormente verdadero para mí" /><span class="option-dot" aria-hidden="true"><span class="dot-inner"></span></span><span class="option-val" aria-hidden="true">4</span></label>
+                  <label class="likert-option" data-value="5"><input type="radio" name="item3" value="5" aria-label="Me describe perfectamente" /><span class="option-dot" aria-hidden="true"><span class="dot-inner"></span></span><span class="option-val" aria-hidden="true">5</span></label>
+                </div>
+              </fieldset>
+            </li>
+
+            <li class="item-card" data-item="4">
+              <div class="item-number" aria-hidden="true">04</div>
+              <fieldset>
+                <legend class="item-text">
+                  <span lang="es" data-es="Necesito constantemente validación o retroalimentación de los sistemas de IA para sentirme seguro/a en mis decisiones." data-en="I constantly need validation or feedback from AI systems to feel confident in my decisions.">Necesito constantemente validación o retroalimentación de los sistemas de IA para sentirme seguro/a en mis decisiones.</span>
+                </legend>
+                <div class="likert-options" role="radiogroup" aria-label="Ítem 4">
+                  <label class="likert-option" data-value="1"><input type="radio" name="item4" value="1" required aria-label="Completamente falso para mí" /><span class="option-dot" aria-hidden="true"><span class="dot-inner"></span></span><span class="option-val" aria-hidden="true">1</span></label>
+                  <label class="likert-option" data-value="2"><input type="radio" name="item4" value="2" aria-label="Mayormente falso para mí" /><span class="option-dot" aria-hidden="true"><span class="dot-inner"></span></span><span class="option-val" aria-hidden="true">2</span></label>
+                  <label class="likert-option" data-value="3"><input type="radio" name="item4" value="3" aria-label="Ni verdadero ni falso para mí" /><span class="option-dot" aria-hidden="true"><span class="dot-inner"></span></span><span class="option-val" aria-hidden="true">3</span></label>
+                  <label class="likert-option" data-value="4"><input type="radio" name="item4" value="4" aria-label="Mayormente verdadero para mí" /><span class="option-dot" aria-hidden="true"><span class="dot-inner"></span></span><span class="option-val" aria-hidden="true">4</span></label>
+                  <label class="likert-option" data-value="5"><input type="radio" name="item4" value="5" aria-label="Me describe perfectamente" /><span class="option-dot" aria-hidden="true"><span class="dot-inner"></span></span><span class="option-val" aria-hidden="true">5</span></label>
+                </div>
+              </fieldset>
+            </li>
+
+            <li class="item-card" data-item="5">
+              <div class="item-number" aria-hidden="true">05</div>
+              <fieldset>
+                <legend class="item-text">
+                  <span lang="es" data-es="Siento temor de que la IA reemplace mis habilidades o capacidades actuales." data-en="I fear that AI might replace my current skills or abilities.">Siento temor de que la IA reemplace mis habilidades o capacidades actuales.</span>
+                </legend>
+                <div class="likert-options" role="radiogroup" aria-label="Ítem 5">
+                  <label class="likert-option" data-value="1"><input type="radio" name="item5" value="1" required aria-label="Completamente falso para mí" /><span class="option-dot" aria-hidden="true"><span class="dot-inner"></span></span><span class="option-val" aria-hidden="true">1</span></label>
+                  <label class="likert-option" data-value="2"><input type="radio" name="item5" value="2" aria-label="Mayormente falso para mí" /><span class="option-dot" aria-hidden="true"><span class="dot-inner"></span></span><span class="option-val" aria-hidden="true">2</span></label>
+                  <label class="likert-option" data-value="3"><input type="radio" name="item5" value="3" aria-label="Ni verdadero ni falso para mí" /><span class="option-dot" aria-hidden="true"><span class="dot-inner"></span></span><span class="option-val" aria-hidden="true">3</span></label>
+                  <label class="likert-option" data-value="4"><input type="radio" name="item5" value="4" aria-label="Mayormente verdadero para mí" /><span class="option-dot" aria-hidden="true"><span class="dot-inner"></span></span><span class="option-val" aria-hidden="true">4</span></label>
+                  <label class="likert-option" data-value="5"><input type="radio" name="item5" value="5" aria-label="Me describe perfectamente" /><span class="option-dot" aria-hidden="true"><span class="dot-inner"></span></span><span class="option-val" aria-hidden="true">5</span></label>
+                </div>
+              </fieldset>
+            </li>
+          </ol>
+
+          <div class="form-progress" aria-live="polite" aria-atomic="true">
+            <div class="progress-bar" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="5" aria-label="Progreso">
+              <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <span class="progress-label" id="progressLabel" data-es="0 de 5 respondidos" data-en="0 of 5 answered">0 de 5 respondidos</span>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn--primary btn--lg" id="submitBtn" disabled>
+              <span data-es="Calcular resultado" data-en="Calculate result">Calcular resultado</span>
+            </button>
+            <button type="reset" class="btn btn--ghost" id="resetBtn">
+              <span data-es="Reiniciar" data-en="Reset">Reiniciar</span>
+            </button>
+          </div>
+        </form>
+
+        <!-- RESULTS -->
+        <div id="results" class="results" hidden aria-live="polite" aria-atomic="true">
+          <div class="results-inner">
+            <div class="result-score-wrap">
+              <div class="result-dial" aria-hidden="true">
+                <svg viewBox="0 0 120 120" class="dial-svg">
+                  <circle class="dial-track" cx="60" cy="60" r="50" />
+                  <circle class="dial-fill" id="dialFill" cx="60" cy="60" r="50" />
+                </svg>
+                <div class="dial-value">
+                  <span id="scoreDisplay" class="score-num">0</span>
+                  <span class="score-denom">/25</span>
+                </div>
+              </div>
+            </div>
+            <div class="result-info">
+              <p class="result-avg-label" data-es="Promedio por ítem" data-en="Average per item">Promedio por ítem</p>
+              <p class="result-avg" id="avgDisplay">—</p>
+              <div class="result-band" id="resultBand">
+                <span class="band-label" id="bandLabel">—</span>
+              </div>
+              <p class="result-note" data-es="Recuerda: esta escala es una medida continua. No existen puntos de corte validados. Los resultados son orientativos." data-en="Remember: this scale is a continuous measure. There are no validated cut-off points. Results are for reference only.">
+                Recuerda: esta escala es una medida continua. No existen puntos de corte validados. Los resultados son orientativos.
+              </p>
+              <div class="result-actions">
+                <button class="btn btn--ghost btn--sm" id="retakeBtn">
+                  <span data-es="Volver a responder" data-en="Retake">Volver a responder</span>
+                </button>
+                <button class="btn btn--ghost btn--sm" id="copyResultBtn">
+                  <span data-es="Copiar resultado" data-en="Copy result">Copiar resultado</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PSYCHOMETRICS -->
+    <section id="psychometrics" class="section psychometrics" aria-labelledby="psycho-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-es="Evidencias" data-en="Evidence">Evidencias</span>
+          <h2 id="psycho-title" class="section-title" data-es="Propiedades Psicométricas" data-en="Psychometric Properties">Propiedades Psicométricas</h2>
+        </div>
+        <div class="psycho-grid">
+          <article class="psycho-card" aria-labelledby="card1-title">
+            <div class="card-icon" aria-hidden="true">α</div>
+            <h3 id="card1-title" class="card-metric">0.87</h3>
+            <p class="card-label" data-es="Alfa de Cronbach" data-en="Cronbach's Alpha">Alfa de Cronbach</p>
+            <p class="card-note" data-es="Confiabilidad interna" data-en="Internal reliability">Confiabilidad interna</p>
+          </article>
+          <article class="psycho-card" aria-labelledby="card2-title">
+            <div class="card-icon" aria-hidden="true">ω</div>
+            <h3 id="card2-title" class="card-metric">0.87</h3>
+            <p class="card-label" data-es="Omega de McDonald" data-en="McDonald's Omega">Omega de McDonald</p>
+            <p class="card-note" data-es="Consistencia interna" data-en="Internal consistency">Consistencia interna</p>
+          </article>
+          <article class="psycho-card" aria-labelledby="card3-title">
+            <div class="card-icon" aria-hidden="true">◎</div>
+            <h3 id="card3-title" class="card-metric">0.99</h3>
+            <p class="card-label">CFI</p>
+            <p class="card-note" data-es="Índice de ajuste comparativo" data-en="Comparative Fit Index">Índice de ajuste comparativo</p>
+          </article>
+          <article class="psycho-card" aria-labelledby="card4-title">
+            <div class="card-icon" aria-hidden="true">◉</div>
+            <h3 id="card4-title" class="card-metric">0.98</h3>
+            <p class="card-label">TLI</p>
+            <p class="card-note" data-es="Índice Tucker-Lewis" data-en="Tucker-Lewis Index">Índice Tucker-Lewis</p>
+          </article>
+          <article class="psycho-card" aria-labelledby="card5-title">
+            <div class="card-icon" aria-hidden="true">∿</div>
+            <h3 id="card5-title" class="card-metric">0.05</h3>
+            <p class="card-label">RMSEA</p>
+            <p class="card-note" data-es="Error de aprox. cuadrático medio" data-en="Root Mean Square Error">Error de aprox. cuadrático medio</p>
+          </article>
+          <article class="psycho-card" aria-labelledby="card6-title">
+            <div class="card-icon" aria-hidden="true">⊕</div>
+            <h3 id="card6-title" class="card-metric">0.02</h3>
+            <p class="card-label">SRMR</p>
+            <p class="card-note" data-es="Residuo cuadrático estandarizado" data-en="Standardized Root Mean Residual">Residuo cuadrático estandarizado</p>
+          </article>
+        </div>
+        <div class="structure-note">
+          <div class="structure-badge" aria-hidden="true">1F</div>
+          <p data-es="Estructura unifactorial confirmada mediante análisis factorial exploratorio (AFE) y confirmatorio (AFC)." data-en="Unifactorial structure confirmed by exploratory (EFA) and confirmatory (CFA) factor analyses.">
+            Estructura unifactorial confirmada mediante análisis factorial exploratorio (AFE) y confirmatorio (AFC).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESPONSE SCALE TABLE -->
+    <section id="response-scale" class="section response-scale" aria-labelledby="rs-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-es="Calificación" data-en="Scoring">Calificación</span>
+          <h2 id="rs-title" class="section-title" data-es="Escala de Respuesta y Calificación" data-en="Response Scale and Scoring">Escala de Respuesta y Calificación</h2>
+        </div>
+        <div class="rs-grid">
+          <div class="rs-table-wrap">
+            <table class="rs-table">
+              <caption class="sr-only" data-es="Escala de respuesta de 5 puntos" data-en="5-point response scale">Escala de respuesta de 5 puntos</caption>
+              <thead>
+                <tr>
+                  <th scope="col" data-es="Puntaje" data-en="Score">Puntaje</th>
+                  <th scope="col" data-es="Español" data-en="Spanish">Español</th>
+                  <th scope="col" data-es="English" data-en="English">English</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1</td>
+                  <td>Completamente falso para mí</td>
+                  <td>Completely untrue for me</td>
+                </tr>
+                <tr>
+                  <td>2</td>
+                  <td>Mayormente falso para mí</td>
+                  <td>Mostly untrue for me</td>
+                </tr>
+                <tr>
+                  <td>3</td>
+                  <td>Ni verdadero ni falso para mí</td>
+                  <td>Neither true nor untrue for me</td>
+                </tr>
+                <tr>
+                  <td>4</td>
+                  <td>Mayormente verdadero para mí</td>
+                  <td>Mostly true for me</td>
+                </tr>
+                <tr>
+                  <td>5</td>
+                  <td>Me describe perfectamente</td>
+                  <td>Describes me perfectly</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="scoring-info">
+            <h3 data-es="Cómo calificar" data-en="How to score">Cómo calificar</h3>
+            <ol class="scoring-steps">
+              <li data-es="Suma las respuestas a los 5 ítems (o calcula el promedio)." data-en="Sum the responses to the 5 items (or calculate the average).">Suma las respuestas a los 5 ítems (o calcula el promedio).</li>
+              <li data-es="Puntaje mínimo: 5 — Puntaje máximo: 25." data-en="Minimum score: 5 — Maximum score: 25.">Puntaje mínimo: 5 — Puntaje máximo: 25.</li>
+              <li data-es="Puntuaciones más altas = mayor dependencia hacia la IA." data-en="Higher scores = greater dependence on AI.">Puntuaciones más altas = mayor dependencia hacia la IA.</li>
+              <li data-es="No usar puntos de corte arbitrarios." data-en="Do not use arbitrary cut-off points.">No usar puntos de corte arbitrarios.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CITATION -->
+    <section id="citation" class="section citation" aria-labelledby="cit-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-es="Referencia" data-en="Reference">Referencia</span>
+          <h2 id="cit-title" class="section-title" data-es="Cita Recomendada" data-en="Recommended Citation">Cita Recomendada</h2>
+        </div>
+        <div class="citation-cards">
+          <article class="citation-card" aria-labelledby="apa-title">
+            <header class="citation-card-header">
+              <h3 id="apa-title">APA 7</h3>
+              <button class="copy-btn" data-copy="apa" aria-label="Copiar cita APA 7">
+                <span class="copy-icon" aria-hidden="true">⎘</span>
+                <span data-es="Copiar" data-en="Copy">Copiar</span>
+              </button>
+            </header>
+            <blockquote class="citation-text" id="apa-text">
+              Morales-García, W. C., Sairitupa-Sanchez, L. Z., Morales-García, S. B., &amp; Morales-García, M. (2024). Development and validation of a scale for dependence on artificial intelligence in university students. <cite>Frontiers in Education, 9</cite>, 1323898. https://doi.org/10.3389/feduc.2024.1323898
+            </blockquote>
+          </article>
+          <article class="citation-card" aria-labelledby="journal-title">
+            <header class="citation-card-header">
+              <h3 id="journal-title" data-es="Formato de Revista" data-en="Journal Format">Formato de Revista</h3>
+              <button class="copy-btn" data-copy="journal" aria-label="Copiar cita en formato de revista">
+                <span class="copy-icon" aria-hidden="true">⎘</span>
+                <span data-es="Copiar" data-en="Copy">Copiar</span>
+              </button>
+            </header>
+            <blockquote class="citation-text" id="journal-text">
+              Morales-García WC, Sairitupa-Sanchez LZ, Morales-García SB and Morales-García M (2024) Development and validation of a scale for dependence on artificial intelligence in university students. <cite>Frontiers in Education, 9</cite>:1323898. doi: 10.3389/feduc.2024.1323898
+            </blockquote>
+          </article>
+        </div>
+        <div class="article-links">
+          <a href="https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2024.1323898/full" target="_blank" rel="noopener noreferrer" class="link-btn">
+            <span class="link-icon" aria-hidden="true">↗</span>
+            <span data-es="Ver artículo en Frontiers" data-en="View article on Frontiers">Ver artículo en Frontiers</span>
+          </a>
+          <a href="https://doi.org/10.3389/feduc.2024.1323898" target="_blank" rel="noopener noreferrer" class="link-btn">
+            <span class="link-icon" aria-hidden="true">↗</span>
+            <span>DOI: 10.3389/feduc.2024.1323898</span>
+          </a>
+          <a href="https://drive.google.com/file/d/1At3-4ajyOW06B6ND_CHnxAVYWJH9Xek8/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="link-btn">
+            <span class="link-icon" aria-hidden="true">↗</span>
+            <span data-es="Ver en Google Drive" data-en="View on Google Drive">Ver en Google Drive</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PERMISSION -->
+    <section id="permission" class="section permission" aria-labelledby="perm-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-es="Autorización" data-en="Authorization">Autorización</span>
+          <h2 id="perm-title" class="section-title" data-es="Permiso de Uso" data-en="Permission for Use">Permiso de Uso</h2>
+        </div>
+        <div class="permission-grid">
+          <div class="permission-text">
+            <p lang="es" data-es="La escala DIA/DAI es gratuita y libre para fines de investigación, académicos, científicos, clínicos y profesionales. No es necesario solicitar autorización adicional al autor siempre que se cite adecuadamente el artículo original." data-en="The DIA/DAI scale is free and open for research, academic, scientific, clinical, and professional purposes. No additional permission from the author is required as long as the original article is properly cited.">
+              La escala DIA/DAI es gratuita y libre para fines de investigación, académicos, científicos, clínicos y profesionales. No es necesario solicitar autorización adicional al autor siempre que se cite adecuadamente el artículo original.
+            </p>
+            <ul class="permission-list">
+              <li data-es="Tesis y trabajos de grado o posgrado" data-en="Undergraduate and graduate theses">Tesis y trabajos de grado o posgrado</li>
+              <li data-es="Artículos científicos y capítulos de libro" data-en="Scientific articles and book chapters">Artículos científicos y capítulos de libro</li>
+              <li data-es="Reportes académicos y proyectos de investigación" data-en="Academic reports and research projects">Reportes académicos y proyectos de investigación</li>
+              <li data-es="Contextos clínicos y profesionales" data-en="Clinical and professional settings">Contextos clínicos y profesionales</li>
+              <li data-es="Traducciones y adaptaciones (indicando los cambios)" data-en="Translations and adaptations (indicating changes)">Traducciones y adaptaciones (indicando los cambios)</li>
+            </ul>
+          </div>
+          <div class="permission-notice">
+            <div class="notice-icon" aria-hidden="true">✓</div>
+            <h3 data-es="Solo se solicita" data-en="Only requested">Solo se solicita</h3>
+            <ol class="notice-steps">
+              <li data-es="Citar correctamente el artículo original." data-en="Properly cite the original article.">Citar correctamente el artículo original.</li>
+              <li data-es="Indicar si se realizaron adaptaciones, traducciones o modificaciones." data-en="Indicate any adaptations, translations, or modifications made.">Indicar si se realizaron adaptaciones, traducciones o modificaciones.</li>
+            </ol>
+            <div class="signed-by">
+              <strong>Dr. Wilter C. Morales-García</strong>
+              <span>Universidad Peruana Unión</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-es="Contacto" data-en="Contact">Contacto</span>
+          <h2 id="contact-title" class="section-title" data-es="¿Tienes preguntas?" data-en="Have questions?">¿Tienes preguntas?</h2>
+          <p class="section-desc" data-es="Para consultas sobre el instrumento, adaptaciones o colaboraciones de investigación:" data-en="For inquiries about the instrument, adaptations, or research collaborations:">
+            Para consultas sobre el instrumento, adaptaciones o colaboraciones de investigación:
+          </p>
+        </div>
+        <div class="contact-cards">
+          <a href="mailto:wiltermorales@upeu.edu.pe" class="contact-card">
+            <div class="contact-icon" aria-hidden="true">✉</div>
+            <div>
+              <strong data-es="Correo electrónico" data-en="Email">Correo electrónico</strong>
+              <span>wiltermorales@upeu.edu.pe</span>
+            </div>
+          </a>
+          <div class="contact-card contact-card--info">
+            <div class="contact-icon" aria-hidden="true">🏛</div>
+            <div>
+              <strong data-es="Institución" data-en="Institution">Institución</strong>
+              <span>Universidad Peruana Unión</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="brand-abbr">DIA</span>
+          <span class="brand-sep" aria-hidden="true">/</span>
+          <span class="brand-abbr">DAI</span>
+          <p data-es="Escala de Dependencia hacia la Inteligencia Artificial" data-en="Dependence on Artificial Intelligence Scale">Escala de Dependencia hacia la Inteligencia Artificial</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <ul role="list">
+            <li><a href="#about" data-es="Descripción" data-en="About">Descripción</a></li>
+            <li><a href="#test" data-es="Aplicar Escala" data-en="Take the Scale">Aplicar Escala</a></li>
+            <li><a href="#psychometrics" data-es="Psicometría" data-en="Psychometrics">Psicometría</a></li>
+            <li><a href="#citation" data-es="Cita" data-en="Citation">Cita</a></li>
+            <li><a href="#permission" data-es="Permiso" data-en="Permission">Permiso</a></li>
+          </ul>
+        </nav>
+        <div class="footer-copy">
+          <p data-es="© 2024 Dr. Wilter C. Morales-García — Uso libre con cita." data-en="© 2024 Dr. Wilter C. Morales-García — Free use with citation.">
+            © 2024 Dr. Wilter C. Morales-García — Uso libre con cita.
+          </p>
+          <p>
+            <a href="https://doi.org/10.3389/feduc.2024.1323898" target="_blank" rel="noopener noreferrer">Frontiers in Education, 9, 1323898</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>
